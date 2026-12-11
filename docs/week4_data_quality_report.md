@@ -1,4 +1,4 @@
-# Week 4 Data Quality & Bias Audit Report — AI-Finder-Scholarship
+# Week 4 Data Quality & Bias Audit Report - AI-Finder-Scholarship
 
 **Student:** Muhammad Iman Hakimi Bin Abu Supian  
 **Course:** SAIA3113 AI Engineering  
@@ -94,8 +94,8 @@ Two checkable rules were created from FR1, RAI4, and the Topic 3 pipeline risks,
 
 | Priority Improvement | Owner & Timeline | Affected Topic 2 Requirements & Evaluation Criteria | Residual Risk After Mitigation |
 | :--- | :--- | :--- | :--- |
-| **1. Switch PDF Generation to UTF-8 and Keep Page Numbers:** Regenerate jpa_scholarships.pdf with UTF-8 font support so >= and <= signs and source_url strings stay intact, and record actual page numbers in prepared_text.jsonl. | Muhammad Iman Hakimi — Before Topic 5 retrieval and generation testing. | **FR1** (CGPA/income accuracy), **FR2 / RAI4** (100% citation presence and >= 95% source match in docs/week2_evaluation_criteria.md), and **NFR2** (>= 85% correctness). | Sub-section headings inside long PDF pages may still need cross-checking with prepared_table.csv. |
-| **2. Fix JKPJ Text Truncation in Scraper:** Patch HTML parsing for JKPJ bentuk_penajaan ("Pinjaman Boleh Ubah (PBU...") in jpa_scholarships.xlsx and prepared_table.csv, then re-run SHA-256 manifest checks (Cell 9). | Muhammad Iman Hakimi — Before Topic 5 baseline evaluation. | **FR1** (complete JKPJ sponsorship details) and **RAI1** (consistent correctness across overseas and local programmes). | Corpus still covers only the 7 JPA LSP schemes until university bursary PDFs are added. |
+| **1. Switch PDF Generation to UTF-8 and Keep Page Numbers:** Regenerate jpa_scholarships.pdf with UTF-8 font support so >= and <= signs and source_url strings stay intact, and record actual page numbers in prepared_text.jsonl. | Muhammad Iman Hakimi - Before Topic 5 retrieval and generation testing. | **FR1** (CGPA/income accuracy), **FR2 / RAI4** (100% citation presence and >= 95% source match in docs/week2_evaluation_criteria.md), and **NFR2** (>= 85% correctness). | Sub-section headings inside long PDF pages may still need cross-checking with prepared_table.csv. |
+| **2. Fix JKPJ Text Truncation in Scraper:** Patch HTML parsing for JKPJ bentuk_penajaan ("Pinjaman Boleh Ubah (PBU...") in jpa_scholarships.xlsx and prepared_table.csv, then re-run SHA-256 manifest checks (Cell 9). | Muhammad Iman Hakimi - Before Topic 5 baseline evaluation. | **FR1** (complete JKPJ sponsorship details) and **RAI1** (consistent correctness across overseas and local programmes). | Corpus still covers only the 7 JPA LSP schemes until university bursary PDFs are added. |
 
 ---
 
