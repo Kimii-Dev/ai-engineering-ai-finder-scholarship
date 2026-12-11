@@ -35,10 +35,10 @@ Undergraduate and prospective university students searching for scholarships, bu
 | W1 | System map + project scope | README + docs | / |
 | W2 | Architecture + requirements + evaluation criteria | docs/week2_*.md + docs/week2_architecture_v1.png | / |
 | W3 | Data inventory + dual ETL pipeline + manifests | docs/week3_*.md + data/pipeline_v1/ + data/week3_manifest.json | / |
-| W4 | Data quality & bias audit report | [docs/week4_data_quality_report.md]| / |
+| W4 | Data quality & bias audit report | docs/week4_data_quality_report.md| / |
 
 ## Data Quality & Bias Audit
-- **Report:** [docs/week4_data_quality_report.md]
+- **Report:** docs/week4_data_quality_report.md
 - **Audited Outputs:** data/pipeline_v1/documents/prepared_text.jsonl (pipeline_manifest.json) and data/pipeline_v1/tabular/prepared_table.csv (pipeline_manifest.json)
 - **Quality-Gate Decision:** GO WITH CONDITIONS
 - **Unresolved Actions Before Topic 5:**
