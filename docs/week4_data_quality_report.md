@@ -1,11 +1,3 @@
-# Week 4 Data Quality & Bias Audit Report - AI-Finder-Scholarship
-
-**Student:** Muhammad Iman Hakimi Bin Abu Supian  
-**Course:** SAIA3113 AI Engineering  
-**Repository:** ai-engineering-ai-finder-scholarship  
-
----
-
 ## 1. Project and Data Overview
 
 * **Project Title and Purpose:** Scholarship Information Assistant (AI-Finder-Scholarship). It is a document-grounded RAG assistant that helps undergraduate and prospective students check scholarship eligibility, CGPA cutoffs, household income limits, and application deadlines using official Malaysian scholarship documents (docs/week2_requirements.md).
