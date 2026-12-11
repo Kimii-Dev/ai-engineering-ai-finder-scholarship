@@ -37,11 +37,10 @@ Undergraduate and prospective university students searching for scholarships, bu
 | W3 | Data inventory + dual ETL pipeline + manifests | `docs/week3_*.md` + `data/pipeline_v1/` + `data/week3_manifest.json` | / |
 | W4 | Data quality & bias audit report | [`docs/week4_data_quality_report.md`] | / |
 
-## Week 4 Data Quality & Bias Audit
+## Data Quality & Bias Audit
 - **Report:** [`docs/week4_data_quality_report.md`]
 - **Audited Outputs:** `data/pipeline_v1/documents/prepared_text.jsonl` (`pipeline_manifest.json`) and `data/pipeline_v1/tabular/prepared_table.csv` (`pipeline_manifest.json`)
 - **Quality-Gate Decision:** **GO WITH CONDITIONS**
 - **Unresolved Actions Before Topic 5:**
   1. Replace `FPDF` `latin-1` rendering with UTF-8 so `>=`/`<=` operators and `source_url` links are preserved (`V1`), and populate `page` numbers in `prepared_text.jsonl`.
   2. Fix the truncated `bentuk_penajaan` string on `JKPJ` (`"Pinjaman Boleh Ubah (PBU"`) in `prepared_table.csv` (`V2`) and update manifest SHA-256 hashes.
-```[cite: 7, 10, 18, 19]
