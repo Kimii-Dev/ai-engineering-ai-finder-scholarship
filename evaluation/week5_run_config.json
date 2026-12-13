@@ -1,0 +1,27 @@
+{
+  "gate": "GO WITH CONDITIONS",
+  "scope": "Audited JPA LSP 2026 excerpts (prepared_table.csv and prepared_text.jsonl); encoding and truncation controls applied",
+  "practice_only": false,
+  "candidates": {
+    "Candidate_A_Qwen2.5_1.5B": {
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "version": "main",
+      "access_path": "approved runtime",
+      "eligibility": "PASS",
+      "evidence_ref": "A5-PASS-H1-H2-H3",
+      "device": "-1",
+      "task": "text-generation",
+      "library_version": "5.27.1"
+    },
+    "Candidate_B_SmolLM2_1.7B": {
+      "model_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "version": "main",
+      "access_path": "approved runtime",
+      "eligibility": "PASS",
+      "evidence_ref": "A5-PASS-H1-H2-H3",
+      "device": "-1",
+      "task": "text-generation",
+      "library_version": "5.27.1"
+    }
+  }
+}

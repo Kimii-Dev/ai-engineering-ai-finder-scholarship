@@ -1,0 +1,26 @@
+[
+  {
+    "candidate_id": "Candidate_A_Qwen2.5_1.5B",
+    "planned": 10,
+    "attempted": 10,
+    "completed": 10,
+    "errors": 0,
+    "scored": 10,
+    "median_latency_seconds": 17.298631399986334,
+    "scored_quality": 0.9,
+    "successes_over_planned": 0.9,
+    "estimated_token_cost": null
+  },
+  {
+    "candidate_id": "Candidate_B_SmolLM2_1.7B",
+    "planned": 10,
+    "attempted": 10,
+    "completed": 10,
+    "errors": 0,
+    "scored": 10,
+    "median_latency_seconds": 13.672907750005834,
+    "scored_quality": 0.6,
+    "successes_over_planned": 0.6,
+    "estimated_token_cost": null
+  }
+]
